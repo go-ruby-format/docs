@@ -6,3 +6,5 @@ github.com/go-ruby-format/format v0.0.0-20260831115501-f58c7d12507c h1:ffhla/GiF
 github.com/go-ruby-format/format v0.0.0-20260831115501-f58c7d12507c/go.mod h1:1tuz12SHPOcnFSfdPYRFwVvRhMT4Xn4M4jfPFgM7pLA=
 github.com/go-ruby-format/format v0.0.0-20260916093306-887300990e07 h1:jPTvLfwlvAoa6GTyU9dZ5EW102x+6GC+sC3b9qrS61A=
 github.com/go-ruby-format/format v0.0.0-20260916093306-887300990e07/go.mod h1:1tuz12SHPOcnFSfdPYRFwVvRhMT4Xn4M4jfPFgM7pLA=
+github.com/go-ruby-format/format v0.0.0-20261120130156-d6578704b157 h1:9S+U3UwRl3WVmLg9IWNgcNOamkr0jpOOtfAemqVv2jQ=
+github.com/go-ruby-format/format v0.0.0-20261120130156-d6578704b157/go.mod h1:XppheIUqyYR5dhpHlAM+LRYtDM0Keqpz4v3nIrbD0n4=
